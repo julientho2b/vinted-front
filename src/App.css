@@ -63,6 +63,7 @@ section.container {
 
 .background {
   background-color: #ebedee;
+  height: 100vh;
 }
 
 .display {
@@ -75,6 +76,7 @@ section.container {
 .image-offer img {
   height: 600px;
   object-fit: cover;
+  width: 400px;
 }
 
 .article {
@@ -166,4 +168,49 @@ section.container {
 
 .logout {
   background-color: #c2175b;
+}
+
+/* ============================================ */
+/*                  PAGINATION                  */
+/* ============================================ */
+
+.pagination-container {
+  flex-basis: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.pagination {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 20px 0;
+}
+
+.pagination button {
+  min-width: 32px;
+  height: 32px;
+  border: 1px solid #dedede;
+  border-radius: 5px;
+  background-color: white;
+  color: #333;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #f0f0f0;
+}
+
+.pagination .red-button {
+  background-color: #09b1ba;
+  color: white;
+  border-color: #09b1ba;
+}
+
+.pagination button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
 }

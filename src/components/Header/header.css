@@ -56,3 +56,29 @@ header button {
   background-color: #38b1ba;
   color: white;
 }
+
+.input-header {
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.search input {
+  width: 100%;
+}
+
+.input-header input {
+  border-radius: 5px;
+  border: none;
+  background-color: #f5f6f7;
+  height: 40px;
+  outline: none;
+}
+
+.price-min-max {
+  display: flex;
+  margin-top: 20px;
+  align-items: center;
+  gap: 10px;
+}

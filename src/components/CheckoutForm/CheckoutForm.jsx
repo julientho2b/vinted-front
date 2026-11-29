@@ -46,6 +46,8 @@ const CheckoutForm = ({ title, amount, total, portBuyer, port }) => {
       },
     );
 
+    console.log(response.data);
+
     const clientSecret = response.data.client_secret;
 
     // Requête à Stripe pour valider le paiement
@@ -60,6 +62,8 @@ const CheckoutForm = ({ title, amount, total, portBuyer, port }) => {
       // Bloque la redirections
       redirect: "if_required",
     });
+
+    console.log(stripeResponse);
 
     // Si une erreur a lieu pendant la confirmation
     if (stripeResponse.error) {

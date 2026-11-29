@@ -12,12 +12,29 @@ import Payment from "./pages/Payment/Payment";
 
 function App() {
   const [login, setLogin] = useState(Cookies.get("token") ? true : false);
+  const [title, setTitle] = useState("");
+  const [priceMin, setPriceMin] = useState(0);
+  const [priceMax, setPriceMax] = useState(10000);
 
   return (
     <Router>
-      <Header login={login} setLogin={setLogin} />
+      <Header
+        login={login}
+        setLogin={setLogin}
+        title={title}
+        setTitle={setTitle}
+        priceMin={priceMin}
+        priceMax={priceMax}
+        setPriceMin={setPriceMin}
+        setPriceMax={setPriceMax}
+      />
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route
+          path="/"
+          element={
+            <Home title={title} priceMin={priceMin} priceMax={priceMax} />
+          }
+        />
         <Route path="/offer/:id" element={<Offer />} />
         <Route path="/signup" element={<Signup setLogin={setLogin} />} />
         <Route path="/login" element={<Login setLogin={setLogin} />} />
