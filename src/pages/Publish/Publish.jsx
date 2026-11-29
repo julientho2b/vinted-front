@@ -2,7 +2,7 @@ import "./publish.css";
 import { useState } from "react";
 import axios from "axios";
 import Cookies from "js-cookie";
-import { useNavigate, Navigate } from "react-router-dom";
+import { useNavigate, Navigate, Link } from "react-router-dom";
 import { FaPlus } from "react-icons/fa";
 
 const Publish = ({ login }) => {
@@ -43,7 +43,6 @@ const Publish = ({ login }) => {
         },
       );
       console.log(response.data);
-      navigate("/offers");
     } catch (error) {
       console.log(error);
     }
@@ -182,7 +181,9 @@ const Publish = ({ login }) => {
               </div>
             </div>
             <div className="publish-button">
-              <button>Ajouter</button>
+              <Link to="/">
+                <button>Ajouter</button>
+              </Link>
             </div>
           </form>
         </div>

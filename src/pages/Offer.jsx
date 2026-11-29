@@ -14,7 +14,7 @@ const Offer = () => {
           `https://site--backend-vinted--k9z7l7lvnzcp.code.run/offers/${params.id}`,
         );
         setOffer(response.data);
-        console.log(response.data.owner);
+        console.log(response.data.product_image);
       } catch (error) {
         console.error(error.message);
       } finally {
@@ -33,9 +33,7 @@ const Offer = () => {
         <section className="container">
           <div className="display">
             <div className="image-offer">
-              {offer.product_image && (
-                <img src={offer.product_image} alt="offer" />
-              )}
+              <img src={offer.product_image} alt="offer" />
             </div>
             <article className="article">
               <p className="p-price">{offer.product_price} €</p>
@@ -71,19 +69,21 @@ const Offer = () => {
 
               <p className="name">{offer.product_name}</p>
               <p className="description">{offer.product_description}</p>
+
               <div className="picto-name">
-                {offer.owner.account.avatar?.url ? (
+                {offer.owner?.account?.avatar?.url ? (
                   <img
                     className="picto"
-                    src={offer.owner.account.avatar?.url}
+                    src={offer.owner.account.avatar.url}
                     alt="avatar"
                   />
                 ) : (
                   <p className="empty-avatar"></p>
                 )}
 
-                <p>{offer.owner.account.username}</p>
+                <p>{offer.owner?.account?.username}</p>
               </div>
+
               <Link
                 to="/payment"
                 state={{
