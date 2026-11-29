@@ -33,14 +33,9 @@ const Offer = () => {
         <section className="container">
           <div className="display">
             <div className="image-offer">
-              {Array.isArray(offer.product_pictures) &&
-                offer.product_pictures[0] && (
-                  <img
-                    key={offer.product_pictures[0].public_id}
-                    src={offer.product_pictures[0].secure_url}
-                    alt="offer"
-                  />
-                )}
+              {offer.product_image && (
+                <img src={offer.product_image} alt="offer" />
+              )}
             </div>
             <article className="article">
               <p className="p-price">{offer.product_price} €</p>
