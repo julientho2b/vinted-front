@@ -44,7 +44,7 @@ const Publish = ({ login }) => {
         },
       );
       console.log(response.data);
-      navigate("/Offer");
+      navigate("/offers");
     } catch (error) {
       console.log(error);
     }

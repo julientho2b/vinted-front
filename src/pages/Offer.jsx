@@ -11,9 +11,10 @@ const Offer = () => {
     const fetchData = async () => {
       try {
         const response = await axios.get(
-          `https://site--backend-vinted--k9z7l7lvnzcp.code.run/offer/${params.id}`,
+          `https://site--backend-vinted--k9z7l7lvnzcp.code.run/offers/${params.id}`,
         );
         setOffer(response.data);
+        console.log(response.data.owner);
       } catch (error) {
         console.error(error.message);
       } finally {
