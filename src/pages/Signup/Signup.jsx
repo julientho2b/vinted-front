@@ -5,7 +5,7 @@ import Cookies from "js-cookie";
 import "./signup.css";
 import { Link } from "react-router-dom";
 
-const Signup = ({ setLogin }) => {
+const Signup = () => {
   const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -28,7 +28,6 @@ const Signup = ({ setLogin }) => {
       console.log(response.data);
 
       Cookies.set("token", response.data.token);
-      setLogin(true);
     } catch (error) {
       setErrorMessage("Cette adresse email est déjà utilisée");
       return false;

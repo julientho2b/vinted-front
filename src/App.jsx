@@ -36,7 +36,7 @@ function App() {
           }
         />
         <Route path="/offer/:id" element={<Offer />} />
-        <Route path="/signup" element={<Signup setLogin={setLogin} />} />
+        <Route path="/signup" element={<Signup />} />
         <Route path="/login" element={<Login setLogin={setLogin} />} />
         <Route path="/publish" element={<Publish login={login} />} />
         <Route path="/payment" element={<Payment login={login} />} />
