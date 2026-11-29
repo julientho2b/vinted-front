@@ -17,7 +17,7 @@ const Signup = ({ setLogin }) => {
   const handleSubmit = async () => {
     try {
       const response = await axios.post(
-        "https://lereacteur-vinted-api.herokuapp.com/user/signup",
+        "https://site--backend-vinted--k9z7l7lvnzcp.code.run/user/signup",
         {
           username: username,
           email: email,

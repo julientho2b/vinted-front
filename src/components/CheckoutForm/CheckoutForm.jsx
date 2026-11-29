@@ -39,10 +39,10 @@ const CheckoutForm = ({ title, amount, total, portBuyer, port }) => {
 
     // Demande au backend de créer l'intention de paiement, il nous renvoie le clientSecret
     const response = await axios.post(
-      "https://lereacteur-vinted-api.herokuapp.com/v2/payment",
+      "https://site--backend-vinted--k9z7l7lvnzcp.code.run/payment",
       {
         title: title,
-        amount: amount,
+        amount: total,
       },
     );
 
@@ -57,7 +57,7 @@ const CheckoutForm = ({ title, amount, total, portBuyer, port }) => {
       clientSecret,
       // Éventuelle redirection
       confirmParams: {
-        return_url: "http://localhost:5173/",
+        return_url: "https://vinted-front-66l5.netlify.app",
       },
       // Bloque la redirections
       redirect: "if_required",

@@ -35,7 +35,7 @@ const Publish = ({ login }) => {
     const token = Cookies.get("token");
     try {
       const response = await axios.post(
-        "https://lereacteur-vinted-api.herokuapp.com/offer/publish",
+        "https://site--backend-vinted--k9z7l7lvnzcp.code.run/offer/publish",
         formData,
         {
           headers: {

@@ -5,7 +5,7 @@ import { Navigate, useLocation } from "react-router-dom";
 import CheckoutForm from "../../components/CheckoutForm/CheckoutForm";
 // Cette ligne permet de vous connecter à votre compte Stripe en fournissant votre clef publique
 const stripePromise = loadStripe(
-  "pk_test_51HCObyDVswqktOkX6VVcoA7V2sjOJCUB4FBt3EOiAdSz5vWudpWxwcSY8z2feWXBq6lwMgAb5IVZZ1p84ntLq03H00LDVc2RwP",
+  "pk_test_51UdVhyCRh1fCLnaM19g29P4R5WbiTBy6sqB3f4lT5DLrnJMBCicFwbdO0BZUbwKtmGk5a0w1D5HwHojabdkgAKSo003FOW7IC3",
 );
 
 const Payment = ({ login }) => {
@@ -17,8 +17,8 @@ const Payment = ({ login }) => {
 
   let total;
 
-  const portBuyer = 0.59;
-  const port = 1.18;
+  const portBuyer = location.state.amount * 0.1;
+  const port = location.state.amount * 0.2;
 
   total = port + portBuyer + location.state.amount;
 

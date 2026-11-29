@@ -30,7 +30,7 @@ const Home = ({ title, priceMin, priceMax }) => {
       }
       try {
         const response = await axios.get(
-          `https://lereacteur-vinted-api.herokuapp.com/offers${filters}&page=${page}`,
+          `https://site--backend-vinted--k9z7l7lvnzcp.code.run/offers${filters}&page=${page}`,
         );
         // console.log(response.data);
         setData(response.data);
