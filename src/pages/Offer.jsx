@@ -33,15 +33,14 @@ const Offer = () => {
         <section className="container">
           <div className="display">
             <div className="image-offer">
-              {offer.product_pictures.slice(0, 1).map((element) => {
-                return (
+              {Array.isArray(offer.product_pictures) &&
+                offer.product_pictures[0] && (
                   <img
-                    key={element.public_id}
-                    src={element.secure_url}
+                    key={offer.product_pictures[0].public_id}
+                    src={offer.product_pictures[0].secure_url}
                     alt="offer"
                   />
-                );
-              })}
+                )}
             </div>
             <article className="article">
               <p className="p-price">{offer.product_price} €</p>

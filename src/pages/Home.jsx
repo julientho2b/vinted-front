@@ -76,18 +76,19 @@ const Home = ({ title, priceMin, priceMax }) => {
 
                 <p>{element.owner.account.username}</p>
               </div>
-              {element.product_pictures.slice(0, 1).map((pictures) => {
-                return (
-                  <Link key={pictures.public_id} to={`/offer/${element._id}`}>
+              {Array.isArray(element.product_pictures) &&
+                element.product_pictures[0] && (
+                  <Link
+                    key={element.product_pictures[0].public_id}
+                    to={`/offer/${element._id}`}
+                  >
                     <img
-                      src={pictures.url}
+                      src={element.product_pictures[0].url}
                       alt="offer"
                       className="offer-img"
-                      key={pictures.public_id}
                     />
                   </Link>
-                );
-              })}
+                )}
 
               <p>{element.product_price} €</p>
               <div className="product-display">

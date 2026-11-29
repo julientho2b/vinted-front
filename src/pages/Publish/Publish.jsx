@@ -31,7 +31,6 @@ const Publish = ({ login }) => {
     formData.append("city", city);
     formData.append("price", price);
     formData.append("picture", picture);
-
     const token = Cookies.get("token");
     try {
       const response = await axios.post(
