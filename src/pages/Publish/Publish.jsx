@@ -27,7 +27,7 @@ const Publish = ({ login }) => {
     formData.append("brand", brand);
     formData.append("size", size);
     formData.append("color", color);
-    formData.append("conditon", condition);
+    formData.append("condition", condition);
     formData.append("city", city);
     formData.append("price", price);
     formData.append("picture", picture);
