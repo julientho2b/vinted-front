@@ -26,8 +26,6 @@ const Signup = () => {
         },
       );
       console.log(response.data);
-
-      Cookies.set("token", response.data.token);
     } catch (error) {
       setErrorMessage("Cette adresse email est déjà utilisée");
       return false;
