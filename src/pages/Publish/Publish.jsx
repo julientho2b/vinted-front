@@ -43,6 +43,7 @@ const Publish = ({ login }) => {
         },
       );
       console.log(response.data);
+      navigate("/");
     } catch (error) {
       console.log(error);
     }
@@ -181,9 +182,7 @@ const Publish = ({ login }) => {
               </div>
             </div>
             <div className="publish-button">
-              <Link to="/">
-                <button>Ajouter</button>
-              </Link>
+              <button>Ajouter</button>
             </div>
           </form>
         </div>
