@@ -80,7 +80,7 @@ const Offer = () => {
                   <p className="empty-avatar"></p>
                 )}
 
-                <p>{offer.owner}</p>
+                <p>{offer.owner?.account?.username}</p>
               </div>
 
               <Link
