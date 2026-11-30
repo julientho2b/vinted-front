@@ -14,7 +14,6 @@ const Offer = () => {
           `https://site--backend-vinted--k9z7l7lvnzcp.code.run/offers/${params.id}`,
         );
         setOffer(response.data);
-        console.log(response.data.product_image);
       } catch (error) {
         console.error(error.message);
       } finally {
@@ -81,7 +80,7 @@ const Offer = () => {
                   <p className="empty-avatar"></p>
                 )}
 
-                <p>{offer.owner?.account?.username}</p>
+                <p>{offer.owner}</p>
               </div>
 
               <Link
